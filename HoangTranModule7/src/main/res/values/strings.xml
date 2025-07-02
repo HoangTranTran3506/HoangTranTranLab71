@@ -1,4 +1,18 @@
 <!--HoangTranTran - N01613506 -->
 <resources>
     <string name="app_name">HoangTranLab71</string>
+    <string name="open_nav">Open Navigation Drawer</string>
+    <string name="close_nav">Close Navigation Drawer</string>
+    <string name="Home">Home</string>
+    <string name="Settings">Settings</string>
+    <string name="Share">Share</string>
+    <string name="About">About</string>
+    <string name="Logout">Logout</string>
+    <string name="Android">Android Knowledge</string>
+    <string name="mail">contact@androidknowledge.com</string>
+    <string name="HomeFrag">Home Fragment</string>
+    <string name="HoangFrag">Hoang Fragment</string>
+    <string name="SettingsFrag">Settings Fragment</string>
+    <string name="PersonFrag">Person Fragment</string>
+
 </resources>
