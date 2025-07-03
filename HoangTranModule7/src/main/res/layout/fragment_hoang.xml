@@ -1,18 +1,56 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".HoangFragment">
-
+    android:background="@color/light_yellow"
+    android:gravity="center"
+    android:orientation="vertical">
     <!-- TODO: Update blank fragment layout -->
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="@string/HoangFrag"
-        android:textSize="30sp"
-        android:layout_centerInParent="true"
-        android:textColor="@color/lavender"/>
 
-</RelativeLayout>
+    <TextView
+        android:id="@+id/hoa_fullName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/hoang_tran_tran"
+        android:textColor="@android:color/holo_blue_dark"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <RadioGroup
+        android:id="@+id/hoa_radioGroup"
+        android:layout_width="279dp"
+        android:layout_height="166dp"
+        android:layout_marginStart="38dp"
+        android:layout_marginTop="282dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <RadioButton
+            android:id="@+id/hoa_radio1"
+            android:checked="true"
+            android:text="@string/option_1"
+            android:textColor="@color/purple_200"
+            android:layout_height="50dp"
+            android:layout_width="90dp" />
+
+        <RadioButton
+            android:id="@+id/hoa_radio2"
+            android:layout_height="50dp"
+            android:layout_width="90dp"
+            android:textColor="@color/purple_200"
+            android:text="@string/option_2" />
+
+        <RadioButton
+            android:id="@+id/hoa_radio3"
+            android:layout_height="50dp"
+            android:layout_width="90dp"
+            android:textColor="@color/purple_200"
+            android:text="@string/option_3" />
+
+    </RadioGroup>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
