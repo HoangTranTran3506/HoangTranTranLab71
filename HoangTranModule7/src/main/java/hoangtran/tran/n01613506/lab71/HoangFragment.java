@@ -1,17 +1,16 @@
 package hoangtran.tran.n01613506.lab71;
 
-import android.app.AlertDialog;
 import android.os.Bundle;
 
-import androidx.annotation.Nullable;
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.RadioButton;
-import android.widget.RadioGroup;
+import android.widget.ArrayAdapter;
+import android.widget.ListView;
 
 public class HoangFragment extends Fragment {
     @Override
@@ -24,20 +23,24 @@ public class HoangFragment extends Fragment {
     public View onCreateView(@NonNull LayoutInflater inflater, ViewGroup container,
                              Bundle savedInstanceState) {
         View view = inflater.inflate(R.layout.fragment_hoang, container, false);
-        RadioGroup radioGroup = view.findViewById(R.id.hoa_radioGroup);
+        ListView listView = view.findViewById(R.id.hoa_listView);
 
-        radioGroup.setOnCheckedChangeListener((group, checkedId) -> {
-            RadioButton selectedRadioButton = view.findViewById(checkedId);
-            AlertDialog.Builder dialog = new AlertDialog.Builder(requireContext());
-            dialog.setIcon(R.drawable.custom_icon)
-                    .setTitle(getString(R.string.hoang_tran_tran))
-                    .setMessage(selectedRadioButton.getText().toString())
-                    .setPositiveButton(getString(R.string.ok), (dialog1, which) -> dialog1.dismiss())
-                    .setCancelable(false)
-                    .create()
-                    .show();
+        String[] provinces = getResources().getStringArray(R.array.provinces);
+        ArrayAdapter<String> adapter = new ArrayAdapter<>(requireContext(), android.R.layout.simple_list_item_activated_1, provinces);
+        listView.setAdapter(adapter);
+
+        listView.setChoiceMode(ListView.CHOICE_MODE_SINGLE);
+        listView.setSelector(android.R.color.holo_blue_dark);
+
+        listView.setOnItemClickListener((parent, view1, position, id) -> {
+            listView.setItemChecked(position, true);
+
+            Bundle bundle = new Bundle();
+            bundle.putString(getString(R.string.province), provinces[position]);
+            bundle.putInt(getString(R.string.index), position + 1);
+
+            getParentFragmentManager().setFragmentResult(getString(R.string.key), bundle);
         });
-
         return view;
     }
 }

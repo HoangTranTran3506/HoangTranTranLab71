@@ -9,7 +9,7 @@
     <item
         android:id="@+id/hoa_about"
         android:icon="@drawable/nav_about"
-        android:title="@string/hoang_tran_tran"/>
+        android:title="@string/hoang"/>
 
     <item
         android:id="@+id/hoa_person"

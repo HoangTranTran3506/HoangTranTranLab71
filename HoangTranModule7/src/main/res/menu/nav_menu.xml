@@ -10,8 +10,9 @@
 
     <!-- Empty overflow menu -->
     <item
-        android:id="@+id/hoa_action_empty"
-        android:title=""
-        app:showAsAction="never" />
+    android:id="@+id/hoa_action_help"
+    android:icon="@android:drawable/ic_menu_help"
+    android:title="@string/Help"
+    app:showAsAction="never" />
 
 </menu>

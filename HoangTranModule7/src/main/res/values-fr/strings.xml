@@ -3,6 +3,9 @@
     <string name="app_name">HoangTranLab71</string>
     <string name="more">Plus</string>
     <string name="settings">Paramètres</string>
+    <string name="Help">Appeler assistance</string>
+    <string name="support">Pour obtenir de aide, veuillez appeler notre équipe assistance en utilisant le bouton ci-dessous.</string>
+
 
     <string-array name="provinces">
         <item>Ontario</item>
@@ -24,7 +27,7 @@
     <string name="todo">À faire</string>
     <string name="key">clé</string>
     <string name="home">Accueil</string>
-    <string name="h_tran">H.Tran</string>
+    <string name="hoang">Hoang</string>
     <string name="person">Personne</string>
     <string name="hoang_tran_tran">Hoang Tran Tran</string>
     <string name="ok">OK</string>

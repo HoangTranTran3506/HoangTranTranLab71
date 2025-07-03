@@ -60,12 +60,22 @@ public class HoangTran71 extends AppCompatActivity {
 
     @Override
     public boolean onOptionsItemSelected(MenuItem item) {
-        if (item.getItemId() == R.id.hoa_action_settings) {
-            Intent intent = new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS);
-            intent.setData(Uri.parse("package:" + getPackageName()));
-            startActivity(intent);
+        int itemId = item.getItemId();
+
+        if (itemId == R.id.hoa_action_settings) {
+            // Open app settings
+            Intent settingsIntent = new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS);
+            settingsIntent.setData(Uri.parse("package:" + getPackageName()));
+            startActivity(settingsIntent);
             return true;
         }
+        else if (itemId == R.id.hoa_action_help) {
+            // Launch Help Activity (Smith72)
+            Intent helpIntent = new Intent(this, Tran72.class);
+            startActivity(helpIntent);
+            return true;
+        }
+
         return super.onOptionsItemSelected(item);
     }
 }
