@@ -1,42 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu
     xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
-    tools:showIn = "navigation_view">
-
-    <group
-        android:checkableBehavior="single">
-
-        <item
-            android:id="@+id/nav_home"
-            android:icon="@drawable/nav_home"
-            android:title="@string/Home"/>
-
-        <item
-            android:id="@+id/nav_settings"
-            android:icon="@drawable/nav_settings"
-            android:title="@string/Settings"/>
-
-        <item
-            android:id="@+id/nav_share"
-            android:icon="@drawable/nav_share"
-            android:title="@string/Share"/>
-
-        <item
-            android:id="@+id/nav_about"
-            android:icon="@drawable/nav_about"
-            android:title="@string/About"/>
-    </group>
+    xmlns:app="http://schemas.android.com/apk/res-auto">
     <item
-        android:title="">
+        android:id="@+id/hoa_action_settings"
+        android:title="@string/settings"
+        android:icon="@android:drawable/ic_menu_preferences"
+        app:showAsAction="always" />
 
-        <menu>
-            <item
-                android:id="@+id/nav_logout"
-                android:icon="@drawable/nav_logout"
-                android:title="@string/Logout"/>
-        </menu>
-
-    </item>
+    <!-- Empty overflow menu -->
+    <item
+        android:id="@+id/hoa_action_empty"
+        android:title=""
+        app:showAsAction="never" />
 
 </menu>

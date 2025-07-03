@@ -1,18 +1,42 @@
 <!--HoangTranTran - N01613506 -->
 <resources>
     <string name="app_name">HoangTranLab71</string>
-    <string name="open_nav">Open Navigation Drawer</string>
-    <string name="close_nav">Close Navigation Drawer</string>
-    <string name="Home">Home</string>
-    <string name="Settings">Settings</string>
-    <string name="Share">Share</string>
-    <string name="About">About</string>
-    <string name="Logout">Logout</string>
-    <string name="Android">Android Knowledge</string>
-    <string name="mail">contact@androidknowledge.com</string>
-    <string name="HomeFrag">Home Fragment</string>
-    <string name="HoangFrag">Hoang Fragment</string>
-    <string name="SettingsFrag">Settings Fragment</string>
-    <string name="PersonFrag">Person Fragment</string>
+    <string name="more">More</string>
+    <string name="settings">Settings</string>
 
+    <string-array name="provinces">
+        <item>Ontario</item>
+        <item>Quebec</item>
+        <item>Nova Scotia</item>
+        <item>New Brunswick</item>
+        <item>Manitoba</item>
+        <item>British Columbia</item>
+        <item>Prince Edward Island</item>
+        <item>Saskatchewan</item>
+        <item>Alberta</item>
+        <item>Newfoundland and Labrador</item>
+        <item>Northwest Territories</item>
+        <item>Yukon</item>
+        <item>Nunavut</item>
+    </string-array>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="todo">TODO</string>
+    <string name="key">key</string>
+    <string name="home">Home</string>
+    <string name="h_tran">H.Tran</string>
+    <string name="person">Person</string>
+    <string name="hoang_tran_tran">Hoang Tran Tran</string>
+    <string name="ok">OK</string>
+    <string name="hoang_tran">"Hoang Tran + "</string>
+    <string name="option_1">Option 1</string>
+    <string name="option_2">Option 2</string>
+    <string name="option_3">Option 3</string>
+    <string name="province">province</string>
+    <string name="index">index</string>
+    <string name="clock">Clock</string>
+    <string name="province1">PROVINCE</string>
+    <string name="index1">INDEX</string>
+    <string name="dd_mm_yyyy_hh_mm_ss">dd-MM-yyyy HH:mm:ss</string>
+    <string name="hoangtrantranlab7">HoangTranTranLab7</string>
 </resources>
